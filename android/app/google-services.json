@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "374448094779",
+    "project_id": "daily-effort6",
+    "storage_bucket": "daily-effort6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:374448094779:android:ecee4874ed159b5c85261e",
+        "android_client_info": {
+          "package_name": "com.example.fitness_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAphwPuit36CULi3b7O118ptIT2j7yOIlo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

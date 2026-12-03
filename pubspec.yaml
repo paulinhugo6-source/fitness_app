@@ -1,0 +1,71 @@
+name: fitness_app
+description: "Daily Effort - App de fitness con sensores (huella, podometro, acelerometro, giroscopio) y GPS - UPFIM 4TIG1"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Widgets Material (reemplaza a package:flutter/material.dart)
+  material_ui: ^1.11.1
+
+  # Iconos estilo iOS
+  cupertino_icons: ^1.0.8
+
+  # RF-01 Autenticacion biometrica (huella)
+  local_auth: ^3.0.2
+
+  # RF-02 Podometro (sensor STEP_COUNTER de Android)
+  pedometer: ^4.2.0
+
+  # RF-03 y RF-04 Acelerometro y giroscopio
+  sensors_plus: ^7.1.1
+
+  # RF-05 GPS
+  geolocator: ^14.1.2
+
+  # RF-05 Mapa interactivo (OpenStreetMap, sin API key)
+  flutter_map: ^8.3.2
+  latlong2: ^0.9.1
+
+  # RF-06 Base de datos local SQLite
+  sqflite: ^2.4.5
+  path: ^1.9.0
+
+  # RNF-02 Permisos en tiempo de ejecucion
+  permission_handler: ^13.0.2
+
+  # Graficas de rendimiento
+  fl_chart: ^1.3.0
+
+  # Sesion del usuario y ajustes (zancada, huella activada)
+  shared_preferences: ^2.5.3
+
+  # Gestion de estado (controlador central del entrenamiento)
+  provider: ^6.1.5
+
+  # Hash SHA-256 de contrasenas
+  crypto: ^3.0.6
+
+  # Formato de fechas en espanol
+  intl: ^0.20.2
+  firebase_core: ^5.2.0
+  firebase_auth: ^7.1.0
+  cloud_firestore: ^7.2.0
+  android_intent_plus: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/imagenes/
