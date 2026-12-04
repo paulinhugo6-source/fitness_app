@@ -341,7 +341,7 @@ class IndicadorInclinacion extends StatelessWidget {
     final double dx = (alabeoGrados / _gradosMaximos).clamp(-1.0, 1.0).toDouble();
     final double dy = (cabeceoGrados / _gradosMaximos).clamp(-1.0, 1.0).toDouble();
     final bool nivelado = cabeceoGrados.abs() < 5 && alabeoGrados.abs() < 5;
-    final Color colorBurbuja = nivelado ? TemaApp.lima : TemaApp.advertencia;
+    final Color colorBurbuja = nivelado ? TemaApp.acento : TemaApp.advertencia;
     final String textoCabeceo = Formato.decimal(cabeceoGrados) + '°';
     final String textoAlabeo = Formato.decimal(alabeoGrados) + '°';
 
@@ -367,7 +367,7 @@ class IndicadorInclinacion extends StatelessWidget {
                   height: tamano * 0.3,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    border: Border.all(color: TemaApp.lima.withValues(alpha: 0.5), width: 1.5),
+                    border: Border.all(color: TemaApp.acento.withValues(alpha: 0.5), width: 1.5),
                   ),
                 ),
               ),

@@ -90,7 +90,7 @@ class GpsService extends ChangeNotifier {
     }
 
     // 1. Permiso (no se activa el GPS sin permiso - RNF-02).
-    final bool permiso = await GestorPermisos.estaConcedido(PermisoApp.ubicacion);
+    final bool permiso = await EstadoPermisos.estaConcedido(PermisoApp.ubicacion);
     if (!permiso) {
       _disponible = false;
       _activo = false;

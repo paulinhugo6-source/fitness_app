@@ -19,7 +19,7 @@ class Imagenes {
 }
 
 /// Muestra una imagen de assets. Si el archivo NO existe o esta danado,
-/// en lugar de un error muestra un respaldo: fondo verde oscuro con un icono.
+/// en lugar de un error muestra un respaldo: fondo rojo oscuro con un icono.
 /// Asi la app nunca se cierra por una imagen faltante (RNF-04).
 ///
 /// [oscurecer] agrega una capa negra encima para que el texto blanco
@@ -92,7 +92,7 @@ class ImagenSegura extends StatelessWidget {
   }
 }
 
-/// Fondo verde oscuro con icono lima (cuando falta la foto).
+/// Fondo rojo oscuro con icono rojo (cuando falta la foto).
 class _Respaldo extends StatelessWidget {
   const _Respaldo({required this.icono, this.ancho, this.alto});
 
@@ -105,9 +105,9 @@ class _Respaldo extends StatelessWidget {
     return Container(
       width: ancho,
       height: alto,
-      color: TemaApp.limaOscuro,
+      color: TemaApp.acentoSuave,
       alignment: Alignment.center,
-      child: Icon(icono, color: TemaApp.lima, size: 44),
+      child: Icon(icono, color: TemaApp.acento, size: 44),
     );
   }
 }

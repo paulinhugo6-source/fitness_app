@@ -107,7 +107,7 @@ class SelectorVistaMapa extends StatelessWidget {
                   duration: const Duration(milliseconds: 200),
                   padding: EdgeInsets.symmetric(horizontal: compacto ? 9 : 12, vertical: 7),
                   decoration: BoxDecoration(
-                    color: activo ? TemaApp.lima : const Color(0x00000000),
+                    color: activo ? TemaApp.acento : const Color(0x00000000),
                     borderRadius: BorderRadius.circular(20),
                   ),
                   child: Row(

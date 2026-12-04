@@ -1,10 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'package:fitness_app/datos/datos_registro.dart';
-import 'package:fitness_app/vistas/registro_datos_fisicos.dart';
 import 'package:fitness_app/utils/constantes.dart';
 import 'package:fitness_app/vistas/opcion_seleccion.dart';
 import 'package:fitness_app/vistas/plantilla_cuestionario.dart';
+import 'package:fitness_app/vistas/registro_datos_fisicos.dart';
 
 /// Registro - Paso 4 de 9: "¿Cual es tu genero?" (una sola opcion).
 class PantallaGenero extends StatefulWidget {

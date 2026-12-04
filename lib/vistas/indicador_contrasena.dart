@@ -41,7 +41,7 @@ class IndicadorContrasena extends StatelessWidget {
       if (segura) {
         nivel = 3;
         etiqueta = 'Fuerte';
-        color = TemaApp.lima;
+        color = TemaApp.acento;
       } else if (fuerza >= 0.6) {
         nivel = 2;
         etiqueta = 'Media';
@@ -99,7 +99,7 @@ class IndicadorContrasena extends StatelessWidget {
                       cumple ? Icons.check_circle : Icons.radio_button_unchecked,
                       key: ValueKey<bool>(cumple),
                       size: 18,
-                      color: cumple ? TemaApp.lima : TemaApp.textoSecundario,
+                      color: cumple ? TemaApp.acento : TemaApp.textoSecundario,
                     ),
                   ),
                   const SizedBox(width: 8),

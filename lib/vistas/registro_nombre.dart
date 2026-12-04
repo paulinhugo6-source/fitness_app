@@ -1,8 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'package:fitness_app/datos/datos_registro.dart';
-import 'package:fitness_app/vistas/registro_cumpleanos.dart';
 import 'package:fitness_app/vistas/plantilla_cuestionario.dart';
+import 'package:fitness_app/vistas/registro_cumpleanos.dart';
 
 /// Registro - Paso 2 de 9: "¿Como te llamas?"
 class PantallaNombre extends StatefulWidget {

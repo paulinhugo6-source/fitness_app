@@ -6,7 +6,7 @@ import 'package:fitness_app/utils/tema_app.dart';
 /// (ej. "Principiante", "Hombre", "Cuidar la salud").
 ///
 /// - Sin seleccionar: fondo gris.
-/// - Seleccionado: fondo verde oscuro, borde lima y marca de verificacion.
+/// - Seleccionado: fondo rojo oscuro, borde rojo y marca de verificacion.
 /// - [multiple] = true muestra una casilla (se pueden elegir varias);
 ///   false muestra un circulo (solo una).
 class OpcionSeleccion extends StatelessWidget {
@@ -40,7 +40,7 @@ class OpcionSeleccion extends StatelessWidget {
         selected: seleccionado,
         label: titulo,
         child: Material(
-          color: seleccionado ? TemaApp.limaOscuro : TemaApp.tarjetaElevada,
+          color: seleccionado ? TemaApp.acentoSuave : TemaApp.tarjetaElevada,
           borderRadius: BorderRadius.circular(14),
           child: InkWell(
             borderRadius: BorderRadius.circular(14),
@@ -51,7 +51,7 @@ class OpcionSeleccion extends StatelessWidget {
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(14),
                 border: Border.all(
-                  color: seleccionado ? TemaApp.lima : const Color(0x00000000),
+                  color: seleccionado ? TemaApp.acento : const Color(0x00000000),
                   width: 1.5,
                 ),
               ),
@@ -64,7 +64,7 @@ class OpcionSeleccion extends StatelessWidget {
                         Text(
                           titulo,
                           style: textos.titleSmall?.copyWith(
-                            color: seleccionado ? TemaApp.lima : TemaApp.textoPrincipal,
+                            color: seleccionado ? TemaApp.acento : TemaApp.textoPrincipal,
                           ),
                         ),
                         if (descripcion != null) ...<Widget>[
@@ -77,7 +77,7 @@ class OpcionSeleccion extends StatelessWidget {
                   const SizedBox(width: 12),
                   Icon(
                     icono,
-                    color: seleccionado ? TemaApp.lima : TemaApp.textoSecundario,
+                    color: seleccionado ? TemaApp.acento : TemaApp.textoSecundario,
                   ),
                 ],
               ),

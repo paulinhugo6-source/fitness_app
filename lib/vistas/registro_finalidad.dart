@@ -3,14 +3,14 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
+import 'package:fitness_app/datos/auth_service.dart';
 import 'package:fitness_app/datos/datos_registro.dart';
 import 'package:fitness_app/datos/usuario.dart';
-import 'package:fitness_app/vistas/registro_huella.dart';
-import 'package:fitness_app/datos/auth_service.dart';
 import 'package:fitness_app/utils/constantes.dart';
 import 'package:fitness_app/vistas/dialogo_permiso.dart';
 import 'package:fitness_app/vistas/opcion_seleccion.dart';
 import 'package:fitness_app/vistas/plantilla_cuestionario.dart';
+import 'package:fitness_app/vistas/registro_huella.dart';
 
 /// Registro - Paso 8 de 9: "¿Con que finalidad tienes previsto usar Daily Effort?"
 ///

@@ -3,9 +3,9 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
-import 'package:fitness_app/datos/usuario.dart';
 import 'package:fitness_app/datos/auth_service.dart';
 import 'package:fitness_app/datos/biometria_service.dart';
+import 'package:fitness_app/datos/usuario.dart';
 import 'package:fitness_app/utils/rutas.dart';
 import 'package:fitness_app/utils/tema_app.dart';
 import 'package:fitness_app/vistas/dialogo_permiso.dart';

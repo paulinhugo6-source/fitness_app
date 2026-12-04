@@ -4,9 +4,9 @@ import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 
+import 'package:fitness_app/datos/base_datos_service.dart';
 import 'package:fitness_app/datos/entrenamiento.dart';
 import 'package:fitness_app/datos/premio.dart';
-import 'package:fitness_app/datos/base_datos_service.dart';
 import 'package:fitness_app/utils/tema_app.dart';
 
 /// Saldo de monedas de un usuario.
@@ -93,7 +93,7 @@ class MonedasService {
       descripcion: 'Botella reutilizable de 750 ml con el logo de Daily Effort.',
       costo: 1200,
       icono: Icons.water_drop,
-      color: TemaApp.lima,
+      color: TemaApp.acento,
       categoria: 'Equipo',
     ),
     Premio(
@@ -111,7 +111,7 @@ class MonedasService {
       descripcion: 'Playera deportiva de tela transpirable.',
       costo: 2500,
       icono: Icons.checkroom,
-      color: TemaApp.azulProfundo,
+      color: TemaApp.rojoProfundo,
       categoria: 'Equipo',
     ),
     Premio(

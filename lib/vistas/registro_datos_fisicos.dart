@@ -4,9 +4,9 @@ import 'package:material_ui/material_ui.dart';
 
 import 'package:fitness_app/datos/datos_registro.dart';
 import 'package:fitness_app/datos/usuario.dart';
-import 'package:fitness_app/vistas/registro_actividades.dart';
 import 'package:fitness_app/utils/tema_app.dart';
 import 'package:fitness_app/vistas/plantilla_cuestionario.dart';
+import 'package:fitness_app/vistas/registro_actividades.dart';
 
 /// Registro - Paso 5 de 9: peso y estatura.
 /// Se usan para estimar calorias (MET x peso x horas) y sugerir la
@@ -83,10 +83,10 @@ class _PantallaDatosFisicosState extends State<PantallaDatosFisicos> {
         const SizedBox(height: 14),
         Container(
           padding: const EdgeInsets.all(16),
-          decoration: TemaApp.decoracionTarjeta(color: TemaApp.limaOscuro, colorBorde: TemaApp.lima),
+          decoration: TemaApp.decoracionTarjeta(color: TemaApp.acentoSuave, colorBorde: TemaApp.acento),
           child: Row(
             children: <Widget>[
-              const Icon(Icons.straighten, color: TemaApp.lima),
+              const Icon(Icons.straighten, color: TemaApp.acento),
               const SizedBox(width: 12),
               Expanded(
                 child: Text(
@@ -130,11 +130,11 @@ class _TarjetaValor extends StatelessWidget {
         children: <Widget>[
           Row(
             children: <Widget>[
-              Icon(icono, color: TemaApp.lima),
+              Icon(icono, color: TemaApp.acento),
               const SizedBox(width: 10),
               Text(etiqueta, style: textos.titleMedium),
               const Spacer(),
-              Text(valor, style: textos.headlineMedium?.copyWith(color: TemaApp.lima)),
+              Text(valor, style: textos.headlineMedium?.copyWith(color: TemaApp.acento)),
               const SizedBox(width: 4),
               Text(unidad, style: textos.titleSmall),
             ],

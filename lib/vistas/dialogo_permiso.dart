@@ -15,7 +15,7 @@ Future<bool> mostrarDialogoPermiso(
       List<String> detalles = const <String>[],
       String textoAceptar = 'Continuar',
       String textoCancelar = 'Ahora no',
-      Color color = TemaApp.lima,
+      Color color = TemaApp.acento,
     }) async {
   final bool? respuesta = await showDialog<bool>(
     context: context,

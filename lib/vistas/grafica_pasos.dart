@@ -99,7 +99,7 @@ class GraficaPasosSemana extends StatelessWidget {
                   horizontalLines: <HorizontalLine>[
                     HorizontalLine(
                       y: metaPasos.toDouble(),
-                      color: TemaApp.lima.withValues(alpha: 0.7),
+                      color: TemaApp.acento.withValues(alpha: 0.7),
                       strokeWidth: 1,
                       dashArray: <int>[6, 4],
                     ),
@@ -160,7 +160,7 @@ class GraficaPasosSemana extends StatelessWidget {
           const SizedBox(height: 8),
           Row(
             children: <Widget>[
-              Container(width: 16, height: 2, color: TemaApp.lima),
+              Container(width: 16, height: 2, color: TemaApp.acento),
               const SizedBox(width: 6),
               Text('Meta diaria: ' + Formato.pasos(metaPasos), style: textos.labelMedium),
             ],

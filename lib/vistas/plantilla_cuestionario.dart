@@ -12,7 +12,7 @@ import 'package:fitness_app/utils/tema_app.dart';
 ///   ¿Cuando es tu cumpleanos?                    (titulo grande)
 ///   Texto explicativo gris                       (subtitulo)
 ///   [ contenido de cada pantalla ]
-///   [              Continuar               ]     (boton lima fijo abajo)
+///   [              Continuar               ]     (boton rojo fijo abajo)
 ///
 /// Asi todas las pantallas del cuestionario se ven iguales (criterio #8)
 /// y no se repite el mismo codigo 8 veces (criterio #9).
@@ -87,7 +87,7 @@ class PlantillaCuestionario extends StatelessWidget {
                       value: valor,
                       minHeight: 5,
                       backgroundColor: TemaApp.tarjetaElevada,
-                      color: TemaApp.lima,
+                      color: TemaApp.acento,
                     );
                   },
                 ),

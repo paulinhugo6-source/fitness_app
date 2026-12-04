@@ -118,7 +118,7 @@ class _BotonPestana extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final Color color = seleccionado ? TemaApp.lima : TemaApp.textoSecundario;
+    final Color color = seleccionado ? TemaApp.acento : TemaApp.textoSecundario;
     return Semantics(
       button: true,
       selected: seleccionado,
@@ -131,7 +131,7 @@ class _BotonPestana extends StatelessWidget {
           curve: Curves.easeOut,
           margin: const EdgeInsets.symmetric(horizontal: 2),
           decoration: BoxDecoration(
-            color: seleccionado ? TemaApp.limaOscuro : const Color(0x00000000),
+            color: seleccionado ? TemaApp.acentoSuave : const Color(0x00000000),
             borderRadius: BorderRadius.circular(30),
           ),
           child: Column(
@@ -174,7 +174,7 @@ class _BotonCentral extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final Color color = seleccionado ? TemaApp.lima : TemaApp.textoSecundario;
+    final Color color = seleccionado ? TemaApp.acento : TemaApp.textoSecundario;
     return Semantics(
       button: true,
       selected: seleccionado,
@@ -194,13 +194,13 @@ class _BotonCentral extends StatelessWidget {
                   height: 36,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: seleccionado ? TemaApp.lima : const Color(0x00000000),
-                    border: Border.all(color: TemaApp.lima, width: 2.5),
+                    color: seleccionado ? TemaApp.acento : const Color(0x00000000),
+                    border: Border.all(color: TemaApp.acento, width: 2.5),
                   ),
                   child: Icon(
                     Icons.circle,
                     size: 16,
-                    color: seleccionado ? TemaApp.sobreAcento : TemaApp.lima,
+                    color: seleccionado ? TemaApp.sobreAcento : TemaApp.acento,
                   ),
                 ),
                 if (activo)

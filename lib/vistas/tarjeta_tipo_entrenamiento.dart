@@ -78,7 +78,7 @@ class TarjetaTipoEntrenamiento extends StatelessWidget {
                           Container(
                             padding: const EdgeInsets.all(6),
                             decoration: BoxDecoration(
-                              color: TemaApp.lima,
+                              color: TemaApp.acento,
                               borderRadius: BorderRadius.circular(10),
                             ),
                             child: Icon(tipo.icono, color: TemaApp.sobreAcento, size: 22),
@@ -114,7 +114,7 @@ class TarjetaTipoEntrenamiento extends StatelessWidget {
                           child: const Row(
                             mainAxisSize: MainAxisSize.min,
                             children: <Widget>[
-                              Icon(Icons.location_on, color: TemaApp.lima, size: 14),
+                              Icon(Icons.location_on, color: TemaApp.acento, size: 14),
                               SizedBox(width: 4),
                               Text(
                                 'GPS',
@@ -161,7 +161,7 @@ class MosaicoDeporte extends StatelessWidget {
   final TipoEntrenamiento tipo;
   final VoidCallback alTocar;
 
-  /// true = borde lima y palomita (se usa en el cuestionario de registro).
+  /// true = borde rojo y palomita (se usa en el cuestionario de registro).
   final bool seleccionado;
 
   @override
@@ -189,7 +189,7 @@ class MosaicoDeporte extends StatelessWidget {
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(16),
                 border: Border.all(
-                  color: seleccionado ? TemaApp.lima : const Color(0x00000000),
+                  color: seleccionado ? TemaApp.acento : const Color(0x00000000),
                   width: 2,
                 ),
               ),
@@ -201,12 +201,12 @@ class MosaicoDeporte extends StatelessWidget {
                     children: <Widget>[
                       Icon(
                         tipo.icono,
-                        color: seleccionado ? TemaApp.lima : const Color(0xFFFFFFFF),
+                        color: seleccionado ? TemaApp.acento : const Color(0xFFFFFFFF),
                         size: 24,
                       ),
                       const Spacer(),
                       if (seleccionado)
-                        const Icon(Icons.check_circle, color: TemaApp.lima, size: 20),
+                        const Icon(Icons.check_circle, color: TemaApp.acento, size: 20),
                     ],
                   ),
                   Text(

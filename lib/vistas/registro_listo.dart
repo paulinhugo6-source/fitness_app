@@ -49,7 +49,7 @@ class _PantallaListoState extends State<PantallaListo> with SingleTickerProvider
           gradient: LinearGradient(
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
-            colors: <Color>[TemaApp.limaOscuro, TemaApp.fondo],
+            colors: <Color>[TemaApp.acentoSuave, TemaApp.fondo],
           ),
         ),
         child: SafeArea(
@@ -69,7 +69,7 @@ class _PantallaListoState extends State<PantallaListo> with SingleTickerProvider
                       decoration: BoxDecoration(
                         borderRadius: BorderRadius.circular(lado * 0.22),
                         boxShadow: <BoxShadow>[
-                          BoxShadow(color: TemaApp.lima.withValues(alpha: 0.4), blurRadius: 50),
+                          BoxShadow(color: TemaApp.acento.withValues(alpha: 0.4), blurRadius: 50),
                         ],
                       ),
                       child: ClipRRect(

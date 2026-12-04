@@ -4,16 +4,16 @@ import 'package:flutter_map/flutter_map.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'package:fitness_app/datos/base_datos_service.dart';
 import 'package:fitness_app/datos/entrenamiento.dart';
 import 'package:fitness_app/datos/punto_ruta.dart';
-import 'package:fitness_app/datos/base_datos_service.dart';
 import 'package:fitness_app/utils/constantes.dart';
 import 'package:fitness_app/utils/formato.dart';
 import 'package:fitness_app/utils/tema_app.dart';
-import 'package:fitness_app/vistas/vista_mapa.dart';
 import 'package:fitness_app/vistas/dialogo_permiso.dart';
 import 'package:fitness_app/vistas/grafica_pasos.dart';
 import 'package:fitness_app/vistas/tarjeta_estadistica.dart';
+import 'package:fitness_app/vistas/vista_mapa.dart';
 
 /// Detalle de un entrenamiento guardado: estadisticas, ruta en el mapa
 /// y graficas (RF-06: "acceder a los detalles de cada sesion").
@@ -128,10 +128,10 @@ class _PantallaDetalleEntrenamientoState extends State<PantallaDetalleEntrenamie
         // ---------- Encabezado ----------
         Container(
           padding: const EdgeInsets.all(18),
-          decoration: TemaApp.decoracionTarjeta(color: TemaApp.limaOscuro),
+          decoration: TemaApp.decoracionTarjeta(color: TemaApp.acentoSuave),
           child: Row(
             children: <Widget>[
-              Icon(e.tipo.icono, color: TemaApp.lima, size: 44),
+              Icon(e.tipo.icono, color: TemaApp.acento, size: 44),
               const SizedBox(width: 14),
               Expanded(
                 child: Column(
@@ -235,7 +235,7 @@ class _PantallaDetalleEntrenamientoState extends State<PantallaDetalleEntrenamie
               ),
               _Fila(
                 icono: Icons.av_timer,
-                color: TemaApp.lima,
+                color: TemaApp.acento,
                 etiqueta: 'Ritmo',
                 valor: Formato.ritmo(e.duracion, e.distanciaTotal),
               ),
@@ -369,7 +369,7 @@ class _MapaRutaState extends State<_MapaRuta> {
                       Polyline(
                         points: puntos,
                         strokeWidth: 5,
-                        color: TemaApp.lima,
+                        color: TemaApp.acento,
                         borderStrokeWidth: 2,
                         borderColor: const Color(0xFFFFFFFF),
                       ),

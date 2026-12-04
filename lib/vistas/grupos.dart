@@ -3,15 +3,15 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
-import 'package:fitness_app/datos/reto.dart';
 import 'package:fitness_app/datos/auth_service.dart';
 import 'package:fitness_app/datos/base_datos_service.dart';
-import 'package:fitness_app/vistas/tienda.dart';
+import 'package:fitness_app/datos/reto.dart';
 import 'package:fitness_app/datos/retos_service.dart';
 import 'package:fitness_app/datos/sesion_entrenamiento_service.dart';
 import 'package:fitness_app/utils/formato.dart';
 import 'package:fitness_app/utils/tema_app.dart';
 import 'package:fitness_app/vistas/imagen_segura.dart';
+import 'package:fitness_app/vistas/tienda.dart';
 
 /// Pestana "Grupos": Retos del mes, Vitrina de trofeos y Tienda de coins.
 /// Todo se calcula con los entrenamientos reales guardados en SQLite.
@@ -100,7 +100,7 @@ class _PantallaGruposState extends State<PantallaGrupos> {
           ),
           const SizedBox(height: 6),
           const TabBar(
-            indicatorColor: TemaApp.lima,
+            indicatorColor: TemaApp.acento,
             indicatorWeight: 3,
             labelColor: TemaApp.textoPrincipal,
             unselectedLabelColor: TemaApp.textoSecundario,
@@ -145,7 +145,7 @@ class _VistaRetos extends StatelessWidget {
     final int completados = retos.where((Reto r) => r.completado).length;
 
     return RefreshIndicator(
-      color: TemaApp.lima,
+      color: TemaApp.acento,
       onRefresh: alRecargar,
       child: ListView(
         physics: const AlwaysScrollableScrollPhysics(),
@@ -158,7 +158,7 @@ class _VistaRetos extends StatelessWidget {
           const SizedBox(height: 6),
           Text(
             'Completados este mes: ' + completados.toString() + ' de ' + retos.length.toString(),
-            style: textos.labelMedium?.copyWith(color: TemaApp.lima),
+            style: textos.labelMedium?.copyWith(color: TemaApp.acento),
           ),
           const SizedBox(height: 16),
           if (retos.isNotEmpty) _RetoDestacado(reto: retos.first),
@@ -208,7 +208,7 @@ class _RetoDestacado extends StatelessWidget {
                   child: Container(
                     padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
                     decoration: BoxDecoration(
-                      color: TemaApp.lima,
+                      color: TemaApp.acento,
                       borderRadius: BorderRadius.circular(20),
                     ),
                     child: const Text(
@@ -308,7 +308,7 @@ class _FilaReto extends StatelessWidget {
                   children: <Widget>[
                     Expanded(child: Text(reto.titulo, style: textos.titleSmall)),
                     if (reto.completado)
-                      const Icon(Icons.check_circle, color: TemaApp.lima, size: 20),
+                      const Icon(Icons.check_circle, color: TemaApp.acento, size: 20),
                   ],
                 ),
                 const SizedBox(height: 2),
@@ -385,7 +385,7 @@ class _VistaTrofeos extends StatelessWidget {
     final int columnas = MediaQuery.sizeOf(context).width > 600 ? 5 : 3;
 
     return RefreshIndicator(
-      color: TemaApp.lima,
+      color: TemaApp.acento,
       onRefresh: alRecargar,
       child: ListView(
         physics: const AlwaysScrollableScrollPhysics(),
@@ -396,7 +396,7 @@ class _VistaTrofeos extends StatelessWidget {
               Expanded(child: Text('Vitrina de trofeos', style: textos.titleLarge)),
               Text(
                 ganados.toString() + '/' + trofeos.length.toString(),
-                style: textos.titleSmall?.copyWith(color: TemaApp.lima),
+                style: textos.titleSmall?.copyWith(color: TemaApp.acento),
               ),
             ],
           ),
@@ -423,7 +423,7 @@ class _VistaTrofeos extends StatelessWidget {
               children: <Widget>[
                 Row(
                   children: <Widget>[
-                    const Icon(Icons.military_tech, color: TemaApp.lima),
+                    const Icon(Icons.military_tech, color: TemaApp.acento),
                     const SizedBox(width: 8),
                     Text('Marcas personales', style: textos.titleMedium),
                   ],
@@ -474,7 +474,7 @@ class _CeldaTrofeo extends StatelessWidget {
           builder: (BuildContext contextoDialogo) => AlertDialog(
             icon: _Insignia(
               icono: trofeo.icono,
-              color: TemaApp.lima,
+              color: TemaApp.acento,
               tamano: 72,
               activa: trofeo.desbloqueado,
             ),
@@ -496,7 +496,7 @@ class _CeldaTrofeo extends StatelessWidget {
         children: <Widget>[
           _Insignia(
             icono: trofeo.icono,
-            color: TemaApp.lima,
+            color: TemaApp.acento,
             tamano: 66,
             activa: trofeo.desbloqueado,
           ),
@@ -533,7 +533,7 @@ class _FilaMarca extends StatelessWidget {
           Icon(icono, size: 20, color: TemaApp.textoSecundario),
           const SizedBox(width: 12),
           Expanded(child: Text(etiqueta, style: textos.bodyMedium)),
-          Text(valor, style: textos.titleSmall?.copyWith(color: TemaApp.lima)),
+          Text(valor, style: textos.titleSmall?.copyWith(color: TemaApp.acento)),
         ],
       ),
     );

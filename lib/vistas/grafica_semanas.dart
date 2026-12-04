@@ -26,7 +26,7 @@ enum MetricaSemana {
 ///   Distancia   Duracion   Actividades
 ///   2.45 km     1h 20m     3
 ///   [Distancia] [Duracion] [Actividades]     <- elegir metrica
-///   o----o----o----o----o----o----●          <- linea, la semana actual en lima
+///   o----o----o----o----o----o----●          <- linea, la semana actual en rojo
 ///   OCT.           NOV.
 class GraficaSemanas extends StatefulWidget {
   const GraficaSemanas({super.key, required this.semanas});
@@ -133,7 +133,7 @@ class _GraficaSemanasState extends State<GraficaSemanas> {
                     label: Text(metrica.etiqueta),
                     selected: elegida,
                     onSelected: (_) => setState(() => _metrica = metrica),
-                    selectedColor: TemaApp.lima,
+                    selectedColor: TemaApp.acento,
                     backgroundColor: TemaApp.tarjetaElevada,
                     showCheckmark: false,
                     side: BorderSide.none,
@@ -233,7 +233,7 @@ class _GraficaSemanasState extends State<GraficaSemanas> {
                   LineChartBarData(
                     spots: puntos,
                     isCurved: false,
-                    color: TemaApp.lima,
+                    color: TemaApp.acento,
                     barWidth: 2.5,
                     dotData: FlDotData(
                       show: true,
@@ -241,9 +241,9 @@ class _GraficaSemanasState extends State<GraficaSemanas> {
                         final bool esActual = indice == puntos.length - 1;
                         return FlDotCirclePainter(
                           radius: esActual ? 6 : 3.5,
-                          color: esActual ? TemaApp.lima : TemaApp.fondo,
+                          color: esActual ? TemaApp.acento : TemaApp.fondo,
                           strokeWidth: 2,
-                          strokeColor: TemaApp.lima,
+                          strokeColor: TemaApp.acento,
                         );
                       },
                     ),
@@ -253,8 +253,8 @@ class _GraficaSemanasState extends State<GraficaSemanas> {
                         begin: Alignment.topCenter,
                         end: Alignment.bottomCenter,
                         colors: <Color>[
-                          TemaApp.lima.withValues(alpha: 0.25),
-                          TemaApp.lima.withValues(alpha: 0.0),
+                          TemaApp.acento.withValues(alpha: 0.25),
+                          TemaApp.acento.withValues(alpha: 0.0),
                         ],
                       ),
                     ),

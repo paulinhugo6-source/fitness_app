@@ -4,14 +4,14 @@ import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
 
-import 'package:fitness_app/datos/entrenamiento.dart';
-import 'package:fitness_app/datos/punto_ruta.dart';
-import 'package:fitness_app/datos/usuario.dart';
 import 'package:fitness_app/datos/acelerometro_service.dart';
 import 'package:fitness_app/datos/base_datos_service.dart';
+import 'package:fitness_app/datos/entrenamiento.dart';
 import 'package:fitness_app/datos/giroscopio_service.dart';
 import 'package:fitness_app/datos/gps_service.dart';
 import 'package:fitness_app/datos/podometro_service.dart';
+import 'package:fitness_app/datos/punto_ruta.dart';
+import 'package:fitness_app/datos/usuario.dart';
 import 'package:fitness_app/utils/constantes.dart';
 
 /// Estados posibles de una sesion de entrenamiento.

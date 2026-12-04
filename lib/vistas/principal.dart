@@ -1,14 +1,15 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
-import 'package:fitness_app/vistas/dashboard.dart';
-import 'package:fitness_app/vistas/entrenamiento.dart';
-import 'package:fitness_app/vistas/grupos.dart';
-import 'package:fitness_app/vistas/mapa_gps.dart';
-import 'package:fitness_app/vistas/perfil.dart';
 import 'package:fitness_app/datos/sesion_entrenamiento_service.dart';
 import 'package:fitness_app/utils/permisos.dart';
+import 'package:fitness_app/vistas/dashboard.dart';
+import 'package:fitness_app/vistas/entrenamiento.dart';
+import 'package:fitness_app/vistas/gestor_permisos.dart';
+import 'package:fitness_app/vistas/grupos.dart';
+import 'package:fitness_app/vistas/mapa_gps.dart';
 import 'package:fitness_app/vistas/navegacion_inferior.dart';
+import 'package:fitness_app/vistas/perfil.dart';
 
 /// Contenedor principal despues de iniciar sesion: 5 pestanas
 /// (Inicio, Mapas, Entrenamiento, Grupos, Tu) y la barra flotante.

@@ -1,16 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
 /// Paleta de colores, medidas y tema visual de Daily Effort.
-/// Diseno 4.0: tema OSCURO, negro con ROJO intenso como acento,
+/// Diseno: tema OSCURO, negro con ROJO intenso como acento,
 /// tarjetas gris carbon y un color distinto para cada metrica.
-///
-/// NOTA: los nombres "lima", "limaOscuro", "dorado" y "degradadoAzul" se
-/// conservan para no tener que cambiar todas las pantallas:
-///   lima          = color de acento (rojo intenso)
-///   limaOscuro    = fondo suave del acento (rojo muy oscuro)
-///   dorado        = titulos destacados sobre el degradado (blanco)
-///   degradadoAzul = degradado principal (rojo -> rojo oscuro)
-/// Tambien existen los alias "acento", "acentoSuave" y "degradadoPrincipal".
 class TemaApp {
   TemaApp._(); // Evita que se creen instancias: solo se usan sus valores estaticos.
 
@@ -21,33 +13,33 @@ class TemaApp {
   static const Color borde = Color(0xFF2E2E36);
 
   // ---------------- ACENTO PRINCIPAL (rojo intenso) ----------------
-  static const Color lima = Color(0xFFE50914);
-  static const Color limaOscuro = Color(0xFF3A0A0E); // Fondo suave de tarjetas destacadas
-  static const Color acento = lima;
-  static const Color acentoSuave = limaOscuro;
-  static const Color rojoProfundo = Color(0xFF7A0006);
-  static const Color azulProfundo = rojoProfundo; // alias de compatibilidad
+  /// Botones, iconos activos, barras de progreso.
+  static const Color acento = Color(0xFFE50914);
 
-  /// Texto e iconos encima del rojo.
+  /// Fondo suave del acento (tarjetas destacadas, elementos seleccionados).
+  static const Color acentoSuave = Color(0xFF3A0A0E);
+
+  /// Rojo claro, legible como texto sobre fondo negro.
+  static const Color acentoClaro = Color(0xFFFF4D57);
+
+  /// Rojo oscuro (final de los degradados).
+  static const Color rojoProfundo = Color(0xFF7A0006);
+
+  /// Texto e iconos encima del acento.
   static const Color sobreAcento = Color(0xFFFFFFFF);
 
-  // ---------------- DESTACADOS ----------------
   /// Titulos destacados sobre el degradado rojo.
-  static const Color dorado = Color(0xFFFFFFFF);
-
-  /// Rojo claro, legible sobre fondo negro.
-  static const Color doradoOscuro = Color(0xFFFF4D57);
+  static const Color destacado = Color(0xFFFFFFFF);
 
   /// Oro de las monedas (coins) de la Tienda.
   static const Color oroMoneda = Color(0xFFFFC83D);
 
   /// Degradado rojo de encabezados y bienvenida.
-  static const LinearGradient degradadoAzul = LinearGradient(
+  static const LinearGradient degradadoPrincipal = LinearGradient(
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
     colors: <Color>[Color(0xFFFF1A25), rojoProfundo],
   );
-  static const LinearGradient degradadoPrincipal = degradadoAzul;
 
   // ---------------- COLOR POR METRICA (brillantes sobre negro) ----------------
   static const Color pasos = Color(0xFF22C55E);
@@ -93,11 +85,8 @@ class TemaApp {
     );
   }
 
-  /// Alias para codigo anterior: ahora tambien devuelve el tema claro.
-  static ThemeData get temaOscuro => temaClaro;
-
   /// Tema global de la aplicacion (oscuro: negro y rojo intenso).
-  static ThemeData get temaClaro {
+  static ThemeData get tema {
     final ThemeData base = ThemeData(
       useMaterial3: true,
       brightness: Brightness.dark,
@@ -106,9 +95,9 @@ class TemaApp {
     return base.copyWith(
       scaffoldBackgroundColor: fondo,
       colorScheme: const ColorScheme.dark(
-        primary: lima,
+        primary: acento,
         onPrimary: sobreAcento,
-        secondary: doradoOscuro,
+        secondary: acentoClaro,
         onSecondary: sobreAcento,
         surface: tarjeta,
         onSurface: textoPrincipal,
@@ -160,10 +149,10 @@ class TemaApp {
         labelSmall: TextStyle(fontSize: 11, fontWeight: FontWeight.w500, color: textoSecundario),
       ),
 
-      // Boton principal: pildora azul con texto blanco
+      // Boton principal: pildora roja con texto blanco
       elevatedButtonTheme: ElevatedButtonThemeData(
         style: ElevatedButton.styleFrom(
-          backgroundColor: lima,
+          backgroundColor: acento,
           foregroundColor: sobreAcento,
           disabledBackgroundColor: tarjetaElevada,
           disabledForegroundColor: textoSecundario,
@@ -176,11 +165,11 @@ class TemaApp {
         ),
       ),
 
-      // Boton secundario: contorno azul
+      // Boton secundario: contorno rojo
       outlinedButtonTheme: OutlinedButtonThemeData(
         style: OutlinedButton.styleFrom(
-          foregroundColor: lima,
-          side: const BorderSide(color: lima, width: 1.5),
+          foregroundColor: acento,
+          side: const BorderSide(color: acento, width: 1.5),
           minimumSize: const Size.fromHeight(56),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(radioBoton),
@@ -192,7 +181,7 @@ class TemaApp {
       // Boton de texto
       textButtonTheme: TextButtonThemeData(
         style: TextButton.styleFrom(
-          foregroundColor: lima,
+          foregroundColor: acento,
           textStyle: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600),
         ),
       ),
@@ -202,7 +191,7 @@ class TemaApp {
         filled: true,
         fillColor: tarjeta,
         labelStyle: const TextStyle(color: textoSecundario),
-        floatingLabelStyle: const TextStyle(color: lima),
+        floatingLabelStyle: const TextStyle(color: acento),
         hintStyle: const TextStyle(color: textoSecundario),
         prefixIconColor: textoSecundario,
         suffixIconColor: textoSecundario,
@@ -217,7 +206,7 @@ class TemaApp {
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(radioCampo),
-          borderSide: const BorderSide(color: lima, width: 1.5),
+          borderSide: const BorderSide(color: acento, width: 1.5),
         ),
         errorBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(radioCampo),
@@ -266,22 +255,22 @@ class TemaApp {
               : textoSecundario;
         }),
         trackColor: WidgetStateProperty.resolveWith<Color>((Set<WidgetState> estados) {
-          return estados.contains(WidgetState.selected) ? lima : tarjetaElevada;
+          return estados.contains(WidgetState.selected) ? acento : tarjetaElevada;
         }),
         trackOutlineColor: WidgetStateProperty.all<Color>(const Color(0x00000000)),
       ),
 
       // Deslizador (longitud de zancada en Perfil)
       sliderTheme: SliderThemeData(
-        activeTrackColor: lima,
+        activeTrackColor: acento,
         inactiveTrackColor: tarjetaElevada,
-        thumbColor: lima,
-        overlayColor: lima.withValues(alpha: 0.2),
-        valueIndicatorColor: lima,
+        thumbColor: acento,
+        overlayColor: acento.withValues(alpha: 0.2),
+        valueIndicatorColor: acento,
         valueIndicatorTextStyle: const TextStyle(color: sobreAcento, fontWeight: FontWeight.w700),
       ),
 
-      progressIndicatorTheme: const ProgressIndicatorThemeData(color: lima),
+      progressIndicatorTheme: const ProgressIndicatorThemeData(color: acento),
       dividerTheme: const DividerThemeData(color: borde, thickness: 0.5),
       iconTheme: const IconThemeData(color: textoPrincipal),
     );

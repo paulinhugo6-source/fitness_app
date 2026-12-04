@@ -3,9 +3,9 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
-import 'package:fitness_app/datos/premio.dart';
 import 'package:fitness_app/datos/auth_service.dart';
 import 'package:fitness_app/datos/monedas_service.dart';
+import 'package:fitness_app/datos/premio.dart';
 import 'package:fitness_app/utils/formato.dart';
 import 'package:fitness_app/utils/tema_app.dart';
 
@@ -127,7 +127,7 @@ class _VistaTiendaState extends State<VistaTienda> {
       await showDialog<void>(
         context: context,
         builder: (BuildContext contexto) => AlertDialog(
-          icon: const Icon(Icons.celebration, color: TemaApp.doradoOscuro, size: 48),
+          icon: const Icon(Icons.celebration, color: TemaApp.acentoClaro, size: 48),
           title: const Text('¡Canje exitoso!', textAlign: TextAlign.center),
           content: Column(
             mainAxisSize: MainAxisSize.min,
@@ -177,7 +177,7 @@ class _VistaTiendaState extends State<VistaTienda> {
     final int columnas = MediaQuery.sizeOf(context).width > 600 ? 3 : 2;
 
     return RefreshIndicator(
-      color: TemaApp.lima,
+      color: TemaApp.acento,
       onRefresh: _cargar,
       child: ListView(
         physics: const AlwaysScrollableScrollPhysics(),
@@ -270,11 +270,11 @@ class _BannerSaldo extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.all(20),
       decoration: BoxDecoration(
-        gradient: TemaApp.degradadoAzul,
+        gradient: TemaApp.degradadoPrincipal,
         borderRadius: BorderRadius.circular(TemaApp.radioTarjeta),
         boxShadow: <BoxShadow>[
           BoxShadow(
-            color: TemaApp.lima.withValues(alpha: 0.35),
+            color: TemaApp.acento.withValues(alpha: 0.35),
             blurRadius: 18,
             offset: const Offset(0, 8),
           ),
@@ -316,7 +316,7 @@ class _BannerSaldo extends StatelessWidget {
           const SizedBox(height: 16),
           const Text(
             'Cómo ganar',
-            style: TextStyle(color: TemaApp.dorado, fontWeight: FontWeight.w800),
+            style: TextStyle(color: TemaApp.destacado, fontWeight: FontWeight.w800),
           ),
           const SizedBox(height: 8),
           const Wrap(
@@ -486,14 +486,14 @@ class _CodigoCanje extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
       decoration: BoxDecoration(
-        color: TemaApp.limaOscuro,
+        color: TemaApp.acentoSuave,
         borderRadius: BorderRadius.circular(10),
-        border: Border.all(color: TemaApp.lima),
+        border: Border.all(color: TemaApp.acento),
       ),
       child: Text(
         codigo,
         style: const TextStyle(
-          color: TemaApp.lima,
+          color: TemaApp.acento,
           fontWeight: FontWeight.w900,
           letterSpacing: 2,
           fontSize: 18,
@@ -522,7 +522,7 @@ class _FilaCanje extends StatelessWidget {
           if (premio != null)
             _IconoPremio(premio: premio, tamano: 46)
           else
-            const Icon(Icons.card_giftcard, color: TemaApp.lima, size: 40),
+            const Icon(Icons.card_giftcard, color: TemaApp.acento, size: 40),
           const SizedBox(width: 12),
           Expanded(
             child: Column(
@@ -539,7 +539,7 @@ class _FilaCanje extends StatelessWidget {
           Text(
             canje.codigo,
             style: const TextStyle(
-              color: TemaApp.lima,
+              color: TemaApp.acento,
               fontWeight: FontWeight.w800,
               letterSpacing: 1,
             ),

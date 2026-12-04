@@ -7,9 +7,9 @@ import 'package:crypto/crypto.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import 'package:fitness_app/datos/usuario.dart';
 import 'package:fitness_app/datos/base_datos_service.dart';
 import 'package:fitness_app/datos/nube_service.dart';
+import 'package:fitness_app/datos/usuario.dart';
 import 'package:fitness_app/utils/constantes.dart';
 
 /// Resultado de registrar o iniciar sesion.

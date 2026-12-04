@@ -4,10 +4,10 @@ import 'package:material_ui/material_ui.dart';
 
 import 'package:fitness_app/datos/datos_registro.dart';
 import 'package:fitness_app/datos/usuario.dart';
-import 'package:fitness_app/vistas/registro_genero.dart';
 import 'package:fitness_app/utils/constantes.dart';
 import 'package:fitness_app/utils/tema_app.dart';
 import 'package:fitness_app/vistas/plantilla_cuestionario.dart';
+import 'package:fitness_app/vistas/registro_genero.dart';
 
 /// Registro - Paso 3 de 9: "¡Hola, Edson! ¿Cuando es tu cumpleanos?"
 ///
@@ -169,7 +169,7 @@ class _PantallaCumpleanosState extends State<PantallaCumpleanos> {
         else if (fecha != null)
           Text(
             'Tienes ' + Usuario.calcularEdad(fecha, DateTime.now()).toString() + ' años.',
-            style: textos.bodyMedium?.copyWith(color: TemaApp.lima),
+            style: textos.bodyMedium?.copyWith(color: TemaApp.acento),
           ),
       ],
     );

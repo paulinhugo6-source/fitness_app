@@ -104,7 +104,7 @@ class _PantallaBienvenidaState extends State<PantallaBienvenida> {
       value: SystemUiOverlayStyle.light,
       child: Scaffold(
         body: Container(
-          decoration: const BoxDecoration(gradient: TemaApp.degradadoAzul),
+          decoration: const BoxDecoration(gradient: TemaApp.degradadoPrincipal),
           child: SafeArea(
             child: Column(
               children: <Widget>[
@@ -165,7 +165,7 @@ class _PantallaBienvenidaState extends State<PantallaBienvenida> {
                       width: activo ? 22 : 8,
                       height: 8,
                       decoration: BoxDecoration(
-                        color: activo ? TemaApp.dorado : const Color(0x66FFFFFF),
+                        color: activo ? TemaApp.destacado : const Color(0x66FFFFFF),
                         borderRadius: BorderRadius.circular(4),
                       ),
                     );
@@ -182,7 +182,7 @@ class _PantallaBienvenidaState extends State<PantallaBienvenida> {
                       ElevatedButton(
                         onPressed: () => Navigator.pushNamed(context, Rutas.registro),
                         style: ElevatedButton.styleFrom(
-                          backgroundColor: TemaApp.dorado,
+                          backgroundColor: TemaApp.destacado,
                           foregroundColor: TemaApp.fondo, // texto negro sobre boton blanco
                         ),
                         child: const Text('Unirse gratis'),
@@ -222,7 +222,7 @@ class _Pagina extends StatelessWidget {
             pagina.titulo,
             textAlign: TextAlign.center,
             style: const TextStyle(
-              color: TemaApp.dorado,
+              color: TemaApp.destacado,
               fontSize: 30,
               fontWeight: FontWeight.w900,
               height: 1.1,
@@ -279,7 +279,7 @@ class _MarcoTelefono extends StatelessWidget {
               child: Container(
                 padding: const EdgeInsets.all(10),
                 decoration: BoxDecoration(
-                  color: TemaApp.lima,
+                  color: TemaApp.acento,
                   borderRadius: BorderRadius.circular(14),
                 ),
                 child: Icon(icono, color: TemaApp.sobreAcento, size: 28),

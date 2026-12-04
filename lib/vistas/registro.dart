@@ -1,14 +1,14 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
-import 'package:fitness_app/datos/datos_registro.dart';
-import 'package:fitness_app/vistas/registro_nombre.dart';
 import 'package:fitness_app/datos/auth_service.dart';
+import 'package:fitness_app/datos/datos_registro.dart';
 import 'package:fitness_app/utils/rutas.dart';
 import 'package:fitness_app/utils/tema_app.dart';
 import 'package:fitness_app/vistas/dialogo_permiso.dart';
 import 'package:fitness_app/vistas/indicador_contrasena.dart';
 import 'package:fitness_app/vistas/plantilla_cuestionario.dart';
+import 'package:fitness_app/vistas/registro_nombre.dart';
 
 /// Registro - Paso 1 de 9: "Crea una cuenta" (correo y contrasena).
 ///
@@ -169,7 +169,7 @@ class _PantallaRegistroState extends State<PantallaRegistro> {
         Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: <Widget>[
-            const Icon(Icons.shield_outlined, color: TemaApp.lima, size: 20),
+            const Icon(Icons.shield_outlined, color: TemaApp.acento, size: 20),
             const SizedBox(width: 10),
             Expanded(
               child: Text(

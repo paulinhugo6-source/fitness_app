@@ -2,8 +2,18 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
-import 'package:fitness_app/datos/usuario.dart';
+import 'package:fitness_app/datos/acelerometro_service.dart';
+import 'package:fitness_app/datos/auth_service.dart';
+import 'package:fitness_app/datos/biometria_service.dart';
+import 'package:fitness_app/datos/giroscopio_service.dart';
+import 'package:fitness_app/datos/gps_service.dart';
 import 'package:fitness_app/datos/nube_service.dart';
+import 'package:fitness_app/datos/podometro_service.dart';
+import 'package:fitness_app/datos/sesion_entrenamiento_service.dart';
+import 'package:fitness_app/datos/usuario.dart';
+import 'package:fitness_app/utils/constantes.dart';
+import 'package:fitness_app/utils/rutas.dart';
+import 'package:fitness_app/utils/tema_app.dart';
 import 'package:fitness_app/vistas/bienvenida.dart';
 import 'package:fitness_app/vistas/detalle_entrenamiento.dart';
 import 'package:fitness_app/vistas/login.dart';
@@ -11,16 +21,6 @@ import 'package:fitness_app/vistas/mapa_gps.dart';
 import 'package:fitness_app/vistas/principal.dart';
 import 'package:fitness_app/vistas/registro.dart';
 import 'package:fitness_app/vistas/sensores.dart';
-import 'package:fitness_app/datos/acelerometro_service.dart';
-import 'package:fitness_app/datos/auth_service.dart';
-import 'package:fitness_app/datos/biometria_service.dart';
-import 'package:fitness_app/datos/giroscopio_service.dart';
-import 'package:fitness_app/datos/gps_service.dart';
-import 'package:fitness_app/datos/podometro_service.dart';
-import 'package:fitness_app/datos/sesion_entrenamiento_service.dart';
-import 'package:fitness_app/utils/constantes.dart';
-import 'package:fitness_app/utils/rutas.dart';
-import 'package:fitness_app/utils/tema_app.dart';
 
 /// Prepara todo lo necesario ANTES de mostrar la primera pantalla
 /// (se llama desde main.dart para que main quede corto).
@@ -70,8 +70,7 @@ class DailyEffortApp extends StatelessWidget {
       child: MaterialApp(
         title: Constantes.nombreApp,
         debugShowCheckedModeBanner: false,
-        theme: TemaApp.temaClaro,
-        themeMode: ThemeMode.light,
+        theme: TemaApp.tema, // tema oscuro negro y rojo
         initialRoute: rutaInicial,
         routes: <String, WidgetBuilder>{
           Rutas.bienvenida: (BuildContext context) => const PantallaBienvenida(),

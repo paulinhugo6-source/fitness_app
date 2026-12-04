@@ -203,13 +203,13 @@ class _PantallaRegistroHuellaState extends State<PantallaRegistroHuella>
               height: 150,
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
-                color: lista ? TemaApp.limaOscuro : TemaApp.tarjetaElevada,
-                border: Border.all(color: lista ? TemaApp.lima : TemaApp.borde, width: 3),
+                color: lista ? TemaApp.acentoSuave : TemaApp.tarjetaElevada,
+                border: Border.all(color: lista ? TemaApp.acento : TemaApp.borde, width: 3),
               ),
               child: Icon(
                 Icons.fingerprint,
                 size: 96,
-                color: lista ? TemaApp.lima : TemaApp.textoSecundario,
+                color: lista ? TemaApp.acento : TemaApp.textoSecundario,
               ),
             ),
           ),
@@ -277,7 +277,7 @@ class _Paso extends StatelessWidget {
         children: <Widget>[
           CircleAvatar(
             radius: 14,
-            backgroundColor: hecho ? TemaApp.exito : TemaApp.lima,
+            backgroundColor: hecho ? TemaApp.exito : TemaApp.acento,
             child: hecho
                 ? const Icon(Icons.check, size: 16, color: TemaApp.sobreAcento)
                 : Text(

@@ -4,18 +4,18 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
-import 'package:fitness_app/datos/usuario.dart';
-import 'package:fitness_app/vistas/configuracion.dart';
-import 'package:fitness_app/vistas/historial.dart';
 import 'package:fitness_app/datos/auth_service.dart';
 import 'package:fitness_app/datos/base_datos_service.dart';
 import 'package:fitness_app/datos/sesion_entrenamiento_service.dart';
+import 'package:fitness_app/datos/usuario.dart';
 import 'package:fitness_app/utils/constantes.dart';
 import 'package:fitness_app/utils/formato.dart';
 import 'package:fitness_app/utils/rutas.dart';
 import 'package:fitness_app/utils/tema_app.dart';
+import 'package:fitness_app/vistas/configuracion.dart';
 import 'package:fitness_app/vistas/dialogo_permiso.dart';
 import 'package:fitness_app/vistas/grafica_semanas.dart';
+import 'package:fitness_app/vistas/historial.dart';
 
 /// Pestana "Tu": perfil del usuario con tres sub-pestanas:
 /// - Progreso: grafica de 12 semanas, meta semanal y registro de la semana.
@@ -154,7 +154,7 @@ class _PantallaPerfilState extends State<PantallaPerfil> {
               children: <Widget>[
                 CircleAvatar(
                   radius: 32,
-                  backgroundColor: TemaApp.lima,
+                  backgroundColor: TemaApp.acento,
                   child: Text(
                     usuario.iniciales,
                     style: textos.headlineSmall?.copyWith(color: TemaApp.sobreAcento),
@@ -206,7 +206,7 @@ class _PantallaPerfilState extends State<PantallaPerfil> {
 
           // ---------- Sub-pestanas ----------
           const TabBar(
-            indicatorColor: TemaApp.lima,
+            indicatorColor: TemaApp.acento,
             indicatorWeight: 3,
             labelColor: TemaApp.textoPrincipal,
             unselectedLabelColor: TemaApp.textoSecundario,
@@ -281,7 +281,7 @@ class _VistaProgreso extends StatelessWidget {
     final int hoy = DateTime.now().weekday;
 
     return RefreshIndicator(
-      color: TemaApp.lima,
+      color: TemaApp.acento,
       onRefresh: alRecargar,
       child: ListView(
         physics: const AlwaysScrollableScrollPhysics(),
@@ -312,10 +312,10 @@ class _VistaProgreso extends StatelessWidget {
                             CircularProgressIndicator(
                               value: (actividades / meta).clamp(0.0, 1.0).toDouble(),
                               strokeWidth: 5,
-                              color: TemaApp.lima,
+                              color: TemaApp.acento,
                               backgroundColor: TemaApp.tarjetaElevada,
                             ),
-                            const Icon(Icons.flag, color: TemaApp.lima, size: 22),
+                            const Icon(Icons.flag, color: TemaApp.acento, size: 22),
                           ],
                         ),
                       ),
@@ -341,7 +341,7 @@ class _VistaProgreso extends StatelessWidget {
                       const SizedBox(height: 12),
                       Text(
                         actual == null ? '0' : Formato.duracionCorta(actual.duracion),
-                        style: textos.headlineSmall?.copyWith(color: TemaApp.lima),
+                        style: textos.headlineSmall?.copyWith(color: TemaApp.acento),
                       ),
                       Text('tiempo activo', style: textos.bodySmall),
                       const SizedBox(height: 10),
@@ -393,7 +393,7 @@ class _VistaProgreso extends StatelessWidget {
                           height: activo ? 26 : 8,
                           decoration: BoxDecoration(
                             shape: BoxShape.circle,
-                            color: activo ? TemaApp.lima.withValues(alpha: 0.8) : TemaApp.borde,
+                            color: activo ? TemaApp.acento.withValues(alpha: 0.8) : TemaApp.borde,
                           ),
                         ),
                       ],
@@ -509,7 +509,7 @@ class _Opcion extends StatelessWidget {
   Widget build(BuildContext context) {
     final TextTheme textos = Theme.of(context).textTheme;
     return ListTile(
-      leading: Icon(icono, color: TemaApp.lima),
+      leading: Icon(icono, color: TemaApp.acento),
       title: Text(titulo, style: textos.titleSmall),
       subtitle: Text(subtitulo, style: textos.bodySmall),
       trailing: const Icon(Icons.chevron_right, color: TemaApp.textoSecundario),

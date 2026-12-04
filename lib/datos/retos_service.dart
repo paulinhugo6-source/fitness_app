@@ -2,9 +2,9 @@
 
 import 'package:material_ui/material_ui.dart';
 
+import 'package:fitness_app/datos/base_datos_service.dart';
 import 'package:fitness_app/datos/entrenamiento.dart';
 import 'package:fitness_app/datos/reto.dart';
-import 'package:fitness_app/datos/base_datos_service.dart';
 import 'package:fitness_app/utils/constantes.dart';
 import 'package:fitness_app/utils/tema_app.dart';
 
@@ -58,7 +58,7 @@ class RetosService {
         titulo: 'Reto de ' + mes + ': 400 minutos',
         descripcion: 'Registra 400 minutos de actividad este mes.',
         icono: Icons.timer_outlined,
-        color: TemaApp.lima,
+        color: TemaApp.acento,
         meta: 400,
         valorActual: minutos,
         unidad: 'min',

@@ -3,19 +3,20 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
-import 'package:fitness_app/datos/entrenamiento.dart';
-import 'package:fitness_app/datos/usuario.dart';
 import 'package:fitness_app/datos/acelerometro_service.dart';
 import 'package:fitness_app/datos/auth_service.dart';
+import 'package:fitness_app/datos/entrenamiento.dart';
 import 'package:fitness_app/datos/gps_service.dart';
 import 'package:fitness_app/datos/podometro_service.dart';
 import 'package:fitness_app/datos/sesion_entrenamiento_service.dart';
+import 'package:fitness_app/datos/usuario.dart';
 import 'package:fitness_app/utils/constantes.dart';
 import 'package:fitness_app/utils/formato.dart';
 import 'package:fitness_app/utils/permisos.dart';
 import 'package:fitness_app/utils/rutas.dart';
 import 'package:fitness_app/utils/tema_app.dart';
 import 'package:fitness_app/vistas/dialogo_permiso.dart';
+import 'package:fitness_app/vistas/gestor_permisos.dart';
 import 'package:fitness_app/vistas/indicador_sensor.dart';
 import 'package:fitness_app/vistas/tarjeta_estadistica.dart';
 import 'package:fitness_app/vistas/tarjeta_tipo_entrenamiento.dart';
@@ -309,7 +310,7 @@ class _PantallaEntrenamientoState extends State<PantallaEntrenamiento> {
             padding: const EdgeInsets.all(18),
             child: Row(
               children: <Widget>[
-                const Icon(Icons.sensors, color: TemaApp.lima, size: 30),
+                const Icon(Icons.sensors, color: TemaApp.acento, size: 30),
                 const SizedBox(width: 14),
                 Expanded(
                   child: Column(
@@ -336,13 +337,13 @@ class _PantallaEntrenamientoState extends State<PantallaEntrenamiento> {
   /// Panel de la sesion en curso.
   List<Widget> _vistaSesion(SesionEntrenamientoService sesion, TextTheme textos) {
     final bool pausada = sesion.pausada;
-    final Color colorEstado = pausada ? TemaApp.advertencia : TemaApp.lima;
+    final Color colorEstado = pausada ? TemaApp.advertencia : TemaApp.acento;
 
     return <Widget>[
       // ---------- Cronometro ----------
       Container(
         padding: const EdgeInsets.all(20),
-        decoration: TemaApp.decoracionTarjeta(color: TemaApp.limaOscuro, colorBorde: colorEstado),
+        decoration: TemaApp.decoracionTarjeta(color: TemaApp.acentoSuave, colorBorde: colorEstado),
         child: Column(
           children: <Widget>[
             Row(

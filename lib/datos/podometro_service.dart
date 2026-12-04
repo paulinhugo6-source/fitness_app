@@ -111,7 +111,7 @@ class PodometroService extends ChangeNotifier {
     }
 
     // No se activa el sensor si el permiso no fue concedido (RNF-02).
-    final bool permiso = await GestorPermisos.estaConcedido(PermisoApp.actividadFisica);
+    final bool permiso = await EstadoPermisos.estaConcedido(PermisoApp.actividadFisica);
     if (!permiso) {
       _disponible = false;
       _mensajeError = 'Concede el permiso de Actividad física para contar tus pasos.';

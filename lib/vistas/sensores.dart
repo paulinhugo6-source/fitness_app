@@ -3,16 +3,17 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
-import 'package:fitness_app/datos/usuario.dart';
 import 'package:fitness_app/datos/acelerometro_service.dart';
 import 'package:fitness_app/datos/auth_service.dart';
 import 'package:fitness_app/datos/giroscopio_service.dart';
 import 'package:fitness_app/datos/podometro_service.dart';
 import 'package:fitness_app/datos/sesion_entrenamiento_service.dart';
+import 'package:fitness_app/datos/usuario.dart';
 import 'package:fitness_app/utils/constantes.dart';
 import 'package:fitness_app/utils/formato.dart';
 import 'package:fitness_app/utils/permisos.dart';
 import 'package:fitness_app/utils/tema_app.dart';
+import 'package:fitness_app/vistas/gestor_permisos.dart';
 import 'package:fitness_app/vistas/indicador_sensor.dart';
 
 /// Pantalla de sensores en tiempo real: podometro, acelerometro, giroscopio
@@ -348,7 +349,7 @@ class _PieGiroscopio extends StatelessWidget {
           children: <Widget>[
             Icon(
               giro.girando ? Icons.rotate_right : Icons.pause_circle_outline,
-              color: giro.girando ? TemaApp.lima : TemaApp.textoSecundario,
+              color: giro.girando ? TemaApp.acento : TemaApp.textoSecundario,
             ),
             const SizedBox(width: 8),
             Expanded(
@@ -402,7 +403,7 @@ class _TarjetaExplicacion extends StatelessWidget {
         children: <Widget>[
           Row(
             children: <Widget>[
-              const Icon(Icons.school_outlined, color: TemaApp.lima),
+              const Icon(Icons.school_outlined, color: TemaApp.acento),
               const SizedBox(width: 8),
               Text('¿Qué mide cada sensor?', style: textos.titleMedium),
             ],

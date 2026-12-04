@@ -3,9 +3,9 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
-import 'package:fitness_app/datos/entrenamiento.dart';
 import 'package:fitness_app/datos/auth_service.dart';
 import 'package:fitness_app/datos/base_datos_service.dart';
+import 'package:fitness_app/datos/entrenamiento.dart';
 import 'package:fitness_app/datos/sesion_entrenamiento_service.dart';
 import 'package:fitness_app/utils/constantes.dart';
 import 'package:fitness_app/utils/formato.dart';
@@ -151,7 +151,7 @@ class _PantallaHistorialState extends State<PantallaHistorial> {
     }
 
     return RefreshIndicator(
-      color: TemaApp.lima,
+      color: TemaApp.acento,
       onRefresh: _cargar,
       child: ListView(
         physics: const AlwaysScrollableScrollPhysics(),
@@ -222,12 +222,12 @@ class _TarjetaTotales extends StatelessWidget {
         children: <Widget>[
           Row(
             children: <Widget>[
-              const Icon(Icons.emoji_events_outlined, color: TemaApp.lima),
+              const Icon(Icons.emoji_events_outlined, color: TemaApp.acento),
               const SizedBox(width: 8),
               Expanded(child: Text('Estadísticas acumuladas', style: textos.titleMedium)),
               Text(
                 totales.totalEntrenamientos.toString() + ' sesiones',
-                style: textos.labelMedium?.copyWith(color: TemaApp.lima),
+                style: textos.labelMedium?.copyWith(color: TemaApp.acento),
               ),
             ],
           ),
@@ -325,10 +325,10 @@ class _TarjetaHistorial extends StatelessWidget {
                 width: 50,
                 height: 50,
                 decoration: const BoxDecoration(
-                  color: TemaApp.limaOscuro,
+                  color: TemaApp.acentoSuave,
                   shape: BoxShape.circle,
                 ),
-                child: Icon(entrenamiento.tipo.icono, color: TemaApp.lima, size: 28),
+                child: Icon(entrenamiento.tipo.icono, color: TemaApp.acento, size: 28),
               ),
               const SizedBox(width: 14),
               Expanded(
@@ -393,7 +393,7 @@ class _ChipFiltro extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.only(right: 8),
       child: Material(
-        color: seleccionado ? TemaApp.lima : TemaApp.tarjeta,
+        color: seleccionado ? TemaApp.acento : TemaApp.tarjeta,
         borderRadius: BorderRadius.circular(20),
         child: InkWell(
           borderRadius: BorderRadius.circular(20),

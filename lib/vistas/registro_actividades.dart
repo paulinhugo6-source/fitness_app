@@ -3,10 +3,10 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'package:fitness_app/datos/datos_registro.dart';
-import 'package:fitness_app/vistas/registro_condicion.dart';
 import 'package:fitness_app/utils/constantes.dart';
 import 'package:fitness_app/utils/tema_app.dart';
 import 'package:fitness_app/vistas/plantilla_cuestionario.dart';
+import 'package:fitness_app/vistas/registro_condicion.dart';
 import 'package:fitness_app/vistas/tarjeta_tipo_entrenamiento.dart';
 
 /// Registro - Paso 6 de 9: "¿Que tipo de actividades te gustan?"
@@ -74,7 +74,7 @@ class _PantallaActividadesState extends State<PantallaActividades> {
               ? 'Elige al menos una actividad.'
               : 'Seleccionadas: ' + elegidas.length.toString(),
           style: textos.bodySmall?.copyWith(
-            color: elegidas.isEmpty ? TemaApp.textoSecundario : TemaApp.lima,
+            color: elegidas.isEmpty ? TemaApp.textoSecundario : TemaApp.acento,
           ),
         ),
       ],

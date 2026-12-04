@@ -6,16 +6,17 @@ import 'package:latlong2/latlong.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
-import 'package:fitness_app/datos/entrenamiento.dart';
-import 'package:fitness_app/datos/punto_ruta.dart';
 import 'package:fitness_app/datos/auth_service.dart';
 import 'package:fitness_app/datos/base_datos_service.dart';
+import 'package:fitness_app/datos/entrenamiento.dart';
 import 'package:fitness_app/datos/gps_service.dart';
+import 'package:fitness_app/datos/punto_ruta.dart';
 import 'package:fitness_app/datos/sesion_entrenamiento_service.dart';
 import 'package:fitness_app/utils/constantes.dart';
 import 'package:fitness_app/utils/formato.dart';
 import 'package:fitness_app/utils/permisos.dart';
 import 'package:fitness_app/utils/tema_app.dart';
+import 'package:fitness_app/vistas/gestor_permisos.dart';
 import 'package:fitness_app/vistas/vista_mapa.dart';
 
 /// Mapa interactivo con la ubicacion actual y las rutas (criterio #5, RF-05).
@@ -243,7 +244,7 @@ class _PantallaMapaGpsState extends State<PantallaMapaGps> with WidgetsBindingOb
                   return Polyline(
                     points: puntos,
                     strokeWidth: 4,
-                    color: TemaApp.lima.withValues(alpha: 0.45),
+                    color: TemaApp.acento.withValues(alpha: 0.45),
                   );
                 }).toList(),
               ),
@@ -253,7 +254,7 @@ class _PantallaMapaGpsState extends State<PantallaMapaGps> with WidgetsBindingOb
                   Polyline(
                     points: rutaActual,
                     strokeWidth: 6,
-                    color: TemaApp.lima,
+                    color: TemaApp.acento,
                     borderStrokeWidth: 2,
                     borderColor: const Color(0xFFFFFFFF),
                   ),
@@ -379,7 +380,7 @@ class _PantallaMapaGpsState extends State<PantallaMapaGps> with WidgetsBindingOb
               child: Center(
                 child: Text(
                   Formato.cronometro(sesion.duracion),
-                  style: const TextStyle(color: TemaApp.lima, fontWeight: FontWeight.w700),
+                  style: const TextStyle(color: TemaApp.acento, fontWeight: FontWeight.w700),
                 ),
               ),
             ),
@@ -402,10 +403,10 @@ class _MarcadorActual extends StatelessWidget {
     return Container(
       decoration: BoxDecoration(
         shape: BoxShape.circle,
-        color: TemaApp.lima,
+        color: TemaApp.acento,
         border: Border.all(color: const Color(0xFFFFFFFF), width: 3),
         boxShadow: <BoxShadow>[
-          BoxShadow(color: TemaApp.lima.withValues(alpha: 0.6), blurRadius: 12),
+          BoxShadow(color: TemaApp.acento.withValues(alpha: 0.6), blurRadius: 12),
         ],
       ),
     );
@@ -428,7 +429,7 @@ class _MarcadorInicio extends StatelessWidget {
   }
 }
 
-/// Chip de capa del mapa (activo = lima).
+/// Chip de capa del mapa (activo = rojo).
 class _Chip extends StatelessWidget {
   const _Chip({
     required this.texto,
@@ -448,7 +449,7 @@ class _Chip extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.only(right: 8),
       child: Material(
-        color: activo ? TemaApp.lima : TemaApp.tarjeta.withValues(alpha: 0.95),
+        color: activo ? TemaApp.acento : TemaApp.tarjeta.withValues(alpha: 0.95),
         borderRadius: BorderRadius.circular(20),
         child: InkWell(
           borderRadius: BorderRadius.circular(20),
@@ -489,7 +490,7 @@ class _BotonRedondo extends StatelessWidget {
     return Tooltip(
       message: ayuda,
       child: Material(
-        color: resaltado ? TemaApp.lima : TemaApp.tarjeta,
+        color: resaltado ? TemaApp.acento : TemaApp.tarjeta,
         shape: const CircleBorder(side: BorderSide(color: TemaApp.borde)),
         elevation: 4,
         child: InkWell(
@@ -525,7 +526,7 @@ class _EstadoGps extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     IconData icono = Icons.gps_fixed;
-    Color color = TemaApp.lima;
+    Color color = TemaApp.acento;
     String texto = 'Tu ubicación en tiempo real';
     String? textoAccion;
     VoidCallback? accion;
@@ -671,7 +672,7 @@ class _PanelDatos extends StatelessWidget {
                   valor: (mostrarRuta && velocidadPromedio != null)
                       ? Formato.velocidad(velocidadPromedio!)
                       : '--',
-                  color: TemaApp.lima,
+                  color: TemaApp.acento,
                   grande: true,
                 ),
               ),
